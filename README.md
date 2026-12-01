@@ -183,6 +183,7 @@ Each folder corresponds to a LeetCode problem and contains the solution source c
 | [0006-zigzag-conversion](https://github.com/Sakshamsingh45/leetcode-solutions/tree/master/0006-zigzag-conversion) |
 | [0032-longest-valid-parentheses](https://github.com/Sakshamsingh45/leetcode-solutions/tree/master/0032-longest-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/Sakshamsingh45/leetcode-solutions/tree/master/0049-group-anagrams) |
+| [0065-valid-number](https://github.com/Sakshamsingh45/leetcode-solutions/tree/master/0065-valid-number) |
 | [0187-repeated-dna-sequences](https://github.com/Sakshamsingh45/leetcode-solutions/tree/master/0187-repeated-dna-sequences) |
 | [0290-word-pattern](https://github.com/Sakshamsingh45/leetcode-solutions/tree/master/0290-word-pattern) |
 | [0394-decode-string](https://github.com/Sakshamsingh45/leetcode-solutions/tree/master/0394-decode-string) |
