@@ -4,27 +4,17 @@
 #         self.val = val
 #         self.next = next
 class Solution:
-    def removeNodes(self, head: Optional[ListNode]) -> Optional[ListNode]:
-        cur=head
-        mx_arr=[]
-        while cur is not None:
-            mx_arr.append(cur.val)
-            cur=cur.next
-        mx=float("-inf")
-        for i in range(-1,-len(mx_arr)-1,-1):
-            mx=max(mx,mx_arr[i])
-            mx_arr[i]=mx
-        dummy=ListNode(None,head)
-        prev=dummy
-        cur=head
-        count=0
-        while count<len(mx_arr):
-            if cur==None or cur.val==mx_arr[count]:
-                cur=cur.next
-                prev=prev.next
-            else:
-                prev.next=cur.next
-                cur.next=None
-                cur=prev.next
-            count+=1
+    def removeNodes(self, head: ListNode | None) -> ListNode | None:
+        stack=[]
+        temp=head
+        while temp!=None:
+            while stack and (stack[-1].val<temp.val):
+                stack.pop()
+            stack.append(temp)
+            temp=temp.next
+        temp=dummy=ListNode(0,None)
+        for i in stack:
+            temp.next=i
+            temp=temp.next
+        temp.next=None
         return dummy.next
