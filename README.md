@@ -129,6 +129,7 @@ Each folder corresponds to a LeetCode problem and contains the solution source c
 | [3875-construct-uniform-parity-array-i](https://github.com/Sakshamsingh45/leetcode-solutions/tree/master/3875-construct-uniform-parity-array-i) |
 | [3903-smallest-stable-index-i](https://github.com/Sakshamsingh45/leetcode-solutions/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/Sakshamsingh45/leetcode-solutions/tree/master/3904-smallest-stable-index-ii) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Sakshamsingh45/leetcode-solutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Hash Table
 |  |
 | ------- |
@@ -353,6 +354,7 @@ Each folder corresponds to a LeetCode problem and contains the solution source c
 | [2256-minimum-average-difference](https://github.com/Sakshamsingh45/leetcode-solutions/tree/master/2256-minimum-average-difference) |
 | [3903-smallest-stable-index-i](https://github.com/Sakshamsingh45/leetcode-solutions/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/Sakshamsingh45/leetcode-solutions/tree/master/3904-smallest-stable-index-ii) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Sakshamsingh45/leetcode-solutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
