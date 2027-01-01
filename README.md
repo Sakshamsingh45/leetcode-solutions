@@ -344,6 +344,7 @@ Each folder corresponds to a LeetCode problem and contains the solution source c
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/Sakshamsingh45/leetcode-solutions/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0209-minimum-size-subarray-sum](https://github.com/Sakshamsingh45/leetcode-solutions/tree/master/0209-minimum-size-subarray-sum) |
 | [0275-h-index-ii](https://github.com/Sakshamsingh45/leetcode-solutions/tree/master/0275-h-index-ii) |
+| [0278-first-bad-version](https://github.com/Sakshamsingh45/leetcode-solutions/tree/master/0278-first-bad-version) |
 | [0713-subarray-product-less-than-k](https://github.com/Sakshamsingh45/leetcode-solutions/tree/master/0713-subarray-product-less-than-k) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Sakshamsingh45/leetcode-solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Sakshamsingh45/leetcode-solutions/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
@@ -443,4 +444,8 @@ Each folder corresponds to a LeetCode problem and contains the solution source c
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/Sakshamsingh45/leetcode-solutions/tree/master/1791-find-center-of-star-graph) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Sakshamsingh45/leetcode-solutions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
